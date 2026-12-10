@@ -1,0 +1,2 @@
+经过我的与GitHub的大战，最中还是没有打过GitHub Desktop。我是 Windosw arm 架构，所以源码目前先使用压缩包的方式。
+After my battle with GitHub, I still couldn't beat GitHub Desktop. I'm on a Windows ARM architecture, so for now I'm using the source code in a compressed package.
